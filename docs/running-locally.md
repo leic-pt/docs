@@ -13,14 +13,14 @@ Abre o terminal (ou PowerShell/Command Prompt no Windows) e executa os seguintes
     Se estiveres no Windows, podes clicar com o botão direito, **enquanto pressionas <kbd>SHIFT</kbd>**, no file explorer para abrir o _context menu_ com mais opções, incluindo a de abrir a PowerShell na pasta atual.
 
 ```
-yarn         # Instala as dependências necessárias (equivalente a 'yarn install')
-yarn dev     # Liga o servidor na porta 8000
+npm install   # Instala as dependências necessárias
+npm run dev   # Liga o servidor na porta 8000
 ```
 
 Por vezes, pode haver atualizações às dependências.
 É boa prática executares ambos estes comandos quando quiseres ligar o servidor.
-O `yarn` é inteligente o suficiente para não fazer nada se já tiveres todas as dependências atualizadas!
+O `npm` é inteligente o suficiente para não fazer nada se já tiveres todas as dependências atualizadas!
 
-Após executares o comando `yarn dev`, irá aparecer no terminal que podes ir ao endereço [http://localhost:8000](http://localhost:8080) para veres o site.
+Após executares o comando `npm run dev`, irá aparecer no terminal que podes ir ao endereço [http://localhost:4321](http://localhost:4321) para veres o site.
 
 Para desligar o site, faz <kbd>CTRL</kbd>+<kbd>C</kbd> (sim, no terminal este shortcut não é para copiar).

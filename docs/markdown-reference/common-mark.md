@@ -98,7 +98,7 @@ Conteúdo abaixo
 É possível usar blocos de código _in-line_, isto é, em texto corrido, com um _backtick_ <code>&#96;</code>:
 
 ```md
-Para os resumos, necessitas de `git`, `node` e `yarn`.
+Para os resumos, necessitas de `git` e `node`.
 ```
 
 Também existem _codeblocks_ para trechos maiores, com _syntax highlighting_ (opcional):
