@@ -144,7 +144,7 @@ Após efetuares as tuas alterações, deves correr o formatter para garantir que
 está de acordo com as normas do projeto.
 
 ```
-yarn format
+npm run format
 ```
 
 Se tiveres um editor como o VSCode, podes instalar a extensão do Prettier para executares a formatação

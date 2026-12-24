@@ -3,8 +3,8 @@
 Para contribuires para os [Resumos LEIC](https://resumos.leic.pt), precisas de ter os seguintes programas instalados:
 
 - `git`
-- `node` ([NodeJS](https://nodejs.org) v18+)
-- `yarn`
+- `node` ([NodeJS](https://nodejs.org) v22+)
+- `npm` (vem instalado com o NodeJS)
 - Um editor de texto (por exemplo, [VSCode](https://code.visualstudio.com/))
 
 Segue abaixo o tutorial para o teu sistema operativo.
@@ -33,21 +33,15 @@ De seguida, instalar a última versão do NodeJS:
 nvm install --lts
 ```
 
-Finalmente, instalar o `yarn`:
-
-```bash
-npm i -g yarn
-```
-
 Para instalar o VSCode, pode-se usar o `snap` ou fazer download do ficheiro `.deb`.  
 Instruções mais detalhadas estão na [documentação do VSCode](https://code.visualstudio.com/docs/setup/linux).
 
 ### ArchLinux/Manjaro
 
-Instalar `git`, `nodejs` e `yarn`:
+Instalar `git` e `nodejs`:
 
 ```bash
-sudo pacman -S git nodejs yarn
+sudo pacman -S git nodejs
 ```
 
 Alternativamente, pode-se seguir os passos do Ubuntu para instalar o `node` através do `nvm`.
@@ -65,20 +59,13 @@ paru -S visual-studio-code-bin        # proprietary binary by microsoft (from AU
 
 **Embora seja possível utilizar o Windows, recomenda-se o uso de Linux ou WSL.**  
 Ao usar [WSL (Windows Subsystem for Linux)](https://docs.microsoft.com/en-us/windows/wsl/install),
-deve-se seguir as instruções de Linux (Ubuntu) para a instalação do `git`, `node`, e `yarn`.
+deve-se seguir as instruções de Linux (Ubuntu) para a instalação do `git`, e `node`.
 
 O [VSCode](https://code.visualstudio.com/) deve-se instalar no Windows, mas instalar a [extensão para o WSL](https://code.visualstudio.com/docs/remote/wsl-tutorial).
 
 ### Sem WSL
 
 Fazer download e instalar o [Git Bash](https://git-scm.com/downloads) e o [NodeJS](https://nodejs.org/en/download/) (versão LTS).
-
-Após a instalação do NodeJS, pode-se instalar o `yarn` através do terminal.  
-Na PowerShell ou Command Prompt:
-
-```
-npm i -g yarn
-```
 
 ## MacOS
 
@@ -98,12 +85,6 @@ Instalar `node`:
 
 ```bash
 brew install node
-```
-
-Em seguida, instalar o `yarn`:
-
-```bash
-npm i -g yarn
 ```
 
 Por último, instalar o VSCodium **ou** o VSCode:
